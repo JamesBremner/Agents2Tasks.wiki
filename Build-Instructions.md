@@ -24,3 +24,5 @@ Thread model: posix
 Supported LTO compression algorithms: zlib zstd
 gcc version 11.2.0 (Rev2, Built by MSYS2 project)
 ```
+
+- Optional: Download and install VSCODE from https://code.visualstudio.com/download  This is recomended, but not essential.  ( Alternatively you can run the makefile directly https://github.com/JamesBremner/Agents2Tasks/blob/main/.vscode/makefile ).  If using VSCODE, open the folder where you installed this repo and the VSCODE project will be automatically loaded.
