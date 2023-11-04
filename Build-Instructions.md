@@ -25,4 +25,8 @@ Supported LTO compression algorithms: zlib zstd
 gcc version 11.2.0 (Rev2, Built by MSYS2 project)
 ```
 
-- Optional: Download and install VSCODE from https://code.visualstudio.com/download  This is recomended, but not essential.  ( Alternatively you can run the makefile directly https://github.com/JamesBremner/Agents2Tasks/blob/main/.vscode/makefile ).  If using VSCODE, open the folder where you installed this repo and the VSCODE project will be automatically loaded.
+- Optional: Download and install VSCODE from https://code.visualstudio.com/download  This is recomended, but not essential. Open the folder where you installed this repo and the VSCODE project will be automatically loaded.
+
+- Optional: Instead of using VSCODE you can run the makefile directly with this command
+
+`Agents2Tasks>mingw32-make -f .vscode/makefile starter`
