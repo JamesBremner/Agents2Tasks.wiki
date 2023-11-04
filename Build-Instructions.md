@@ -29,14 +29,12 @@ gcc version 11.2.0 (Rev2, Built by MSYS2 project)
 
 - Optional: Instead of using VSCODE you can run the makefile directly with this command
 
-`Agents2Tasks>mingw32-make -f .vscode/makefile starter`
+`Agents2Tasks>mingw32-make -f .vscode/makefile a2t`
 
 - Whichever method used, the build log should look like this
 
-mingw32-make.exe -f .vscode/makefile starter 
-
 ```
-mingw32-make.exe -f .vscode/makefile starter 
+mingw32-make.exe -f .vscode/makefile a2t 
 
 g++  -std=c++17 -g -D_mingw_ \
 -c -o .vscode/obj/main.o ./src/main.cpp -I./include -I../windex/include -I../raven-set
