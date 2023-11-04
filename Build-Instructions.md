@@ -36,17 +36,19 @@ gcc version 11.2.0 (Rev2, Built by MSYS2 project)
 mingw32-make.exe -f .vscode/makefile starter 
 
 ```
+mingw32-make.exe -f .vscode/makefile starter 
+
 g++  -std=c++17 -g -D_mingw_ \
--c -o .vscode/obj/main.o ./src/main.cpp -I./include -I../windex/include -I../raven-set -I../../code_ext/boost/boost1_78
+-c -o .vscode/obj/main.o ./src/main.cpp -I./include -I../windex/include -I../raven-set
 g++  -std=c++17 -g -D_mingw_ \
--c -o .vscode/obj/cGUI.o ./src/cGUI.cpp -I./include -I../windex/include -I../raven-set -I../../code_ext/boost/boost1_78
+-c -o .vscode/obj/cGUI.o ./src/cGUI.cpp -I./include -I../windex/include -I../raven-set
 g++  -std=c++17 -g -D_mingw_ \
--c -o .vscode/obj/allocator.o ./src/allocator.cpp -I./include -I../windex/include -I../raven-set -I../../code_ext/boost/boost1_78
+-c -o .vscode/obj/allocator.o ./src/allocator.cpp -I./include -I../windex/include -I../raven-set
 g++  -std=c++17 -g -D_mingw_ \
--c -o .vscode/obj/cGraph.o ../PathFinder/src/cGraph.cpp -I./include -I../windex/include -I../raven-set -I../../code_ext/boost/boost1_78
+-c -o .vscode/obj/cGraph.o ../PathFinder/src/cGraph.cpp -I./include -I../windex/include -I../raven-set
 g++  -std=c++17 -g -D_mingw_ \
--c -o .vscode/obj/GraphTheory.o ../PathFinder/src/GraphTheory.cpp -I./include -I../windex/include -I../raven-set -I../../code_ext/boost/boost1_78
+-c -o .vscode/obj/GraphTheory.o ../PathFinder/src/GraphTheory.cpp -I./include -I../windex/include -I../raven-set
 g++ -g \
 -o bin/starter.exe .vscode/obj/main.o .vscode/obj/cGUI.o .vscode/obj/allocator.o .vscode/obj/cGraph.o .vscode/obj/GraphTheory.o  \
--static-libstdc++ -static-libgcc -static -lComctl32 -lgdiplus -lgdi32 -lcomdlg32 -lstdc++fs -L../../code_ext/boost/boost1_78/lib -lboost_system-mgw11-mt-x64-1_78 -lboost_program_options-mgw11-mt-x64-1_78
+-static-libstdc++ -static-libgcc -static -lComctl32 -lgdiplus -lgdi32 -lcomdlg32 -lstdc++fs
 ```
