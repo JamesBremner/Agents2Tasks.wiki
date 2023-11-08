@@ -23,7 +23,7 @@ On input, these lines are ignored if present
 
 | Field | Value | Description
 |---|---|---|
-0 | 'F' or 'H' | assignment by Maxflow or Hungarian algorithm
+0 | 'F' or 'H' or 'A' | assignment by Maxflow or Hungarian or Agents2Tasks algorithm
 1 | string | timeslot name
 2 | string | agent name
 3 | ' to ' | constant for readability
