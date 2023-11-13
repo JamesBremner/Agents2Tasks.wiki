@@ -8,7 +8,6 @@ The console application terminates with a status code.  A non zero code indicate
 11	Timeslots out of order
 12	Duplicate agent name
 13	Duplicate timeslot
-14	Timeslots out of order
 14	Cannot open output file
 15	Cannot open input file
 16	Unit test failed
