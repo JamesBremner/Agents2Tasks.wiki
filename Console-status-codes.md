@@ -13,7 +13,8 @@ The console application terminates with a status code.  A non zero code indicate
 16	Unit test failed
 17	Timeslot conversion overflow
 18      Hungarian failed
-19      Cannot parse timeslot timestamp
+19      max flow error in PathFinder library
+20      Cannot parse timeslot timestamp
 ```
 
 
