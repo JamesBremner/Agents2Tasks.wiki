@@ -1,5 +1,13 @@
 The files are space delimited text files.
 
+## Optimization Specification
+
+This must be the first line in the input file, if present.
+
+| Field | Value | Description
+|---|---|---|
+ 0 | 'c' or 'f' | c optimizes for cost ( this is the default if this is missing )<br>f optimizes for keeping families together
+
 ## Agent Specification
 
 | Field | Value | Description
@@ -7,6 +15,7 @@ The files are space delimited text files.
 0 | 'a' | identifies a line specifying an agent
 1 | string, no spaces | agent name
 2 | double | cost of assigning agent to a task
+3 | string, no spaces | agent's family ( ignored by cost optimization )
 3 | space delimited list of strings | task types agent can be assigned to
 
 ## Timeslot Specification
