@@ -2,20 +2,15 @@ The files are space delimited text files.
 
 ## Optimization Specification
 
-| Field | Value | Description
-|---|---|---|
-0 | 'o' | identifies a line specifying optimization method
-1 | 'c' or 'f' | c optimizes for cost ( this is the default if this is missing )<br>f optimizes for keeping families together
-
 ## Agent Specification
 
 | Field | Value | Description
 |---|---|---|
 0 | 'a' | identifies a line specifying an agent
 1 | string, no spaces | agent name
-2 | double | cost of assigning agent to a task ( ignored by family optimization )
-3 | string, no spaces | agent's family ( ignored by cost optimization )
-3 | space delimited list of strings | task types agent can be assigned to
+2 | double | cost of assigning agent to a task 
+3 | string, no spaces | agent's family
+4 | space delimited list of strings | task types agent can be assigned to
 
 ## Timeslot Specification
 
@@ -29,6 +24,8 @@ The files are space delimited text files.
 
 On input, these lines are ignored if present
 
+On output, there lines display assignments made
+
 | Field | Value | Description
 |---|---|---|
 0 | 'F' or 'H' or 'A' | assignment by Maxflow or Hungarian or Agents2Tasks algorithm
@@ -40,9 +37,9 @@ On input, these lines are ignored if present
 ## Example
 
 ```
-a John 3 teacher cleaner 
-a Margaret 4 accountant cleaner 
-a Andrew 5 accountant teacher 
+a John 3 A teacher cleaner 
+a Margaret 4 B accountant cleaner 
+a Andrew 5 C accountant teacher 
 t 28/OCT/2023 8:30 teacher teacher cleaner 
 t 29/OCT/2023/10:00 teacher accountant 
 t 2/NOV/2023/8:30 teacher teacher accountant 
