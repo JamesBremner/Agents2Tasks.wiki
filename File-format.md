@@ -4,7 +4,8 @@ The files are space delimited text files.
 
 | Field | Value | Description
 |---|---|---|
- 0 | 'c' or 'f' | c optimizes for cost ( this is the default if this is missing )<br>f optimizes for keeping families together
+0 | 'o' | identifies a line specifying optimization method
+1 | 'c' or 'f' | c optimizes for cost ( this is the default if this is missing )<br>f optimizes for keeping families together
 
 ## Agent Specification
 
