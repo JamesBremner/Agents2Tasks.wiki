@@ -2,8 +2,6 @@ The files are space delimited text files.
 
 ## Optimization Specification
 
-This must be the first line in the input file, if present.
-
 | Field | Value | Description
 |---|---|---|
  0 | 'c' or 'f' | c optimizes for cost ( this is the default if this is missing )<br>f optimizes for keeping families together
