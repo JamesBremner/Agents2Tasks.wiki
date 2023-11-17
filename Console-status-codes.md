@@ -15,6 +15,7 @@ The console application terminates with a status code.  A non zero code indicate
 18      Hungarian failed
 19      max flow error in PathFinder library
 20      Cannot parse timeslot timestamp
+21      Cannot open log file
 ```
 
 
