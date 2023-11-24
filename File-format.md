@@ -20,6 +20,8 @@ The files are space delimited text files.
 1 | string, no spaces | group task name
 2 | space delimited list of strings | agents that belong to the group
 
+Note that the group agent name is set to the name of the lead agent with the suffix "_group"
+
 ## Timeslot Specification
 
 | Field | Value | Description
@@ -50,7 +52,7 @@ Output line for agent assigned as part of a group
 1 | string | timeslot name
 2 | string | agent name
 3 | ' in ' | constant for readability
-4 | string | group agent name
+4 | string | group agent name<br> ( i.e. lead agent name + "_group" )
 5 | ' to ' | constant for readability
 6 | string | task type
 
