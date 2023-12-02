@@ -14,6 +14,8 @@ The console application terminates with a status code.  A non zero code indicate
 17	Timeslot conversion overflow
 20      Cannot parse timeslot timestamp
 21      Cannot open log file
+22      No timeslots specified
+23      Duplicate group member
 25      Unspecified group member
 ```
 
