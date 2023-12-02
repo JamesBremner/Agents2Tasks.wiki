@@ -12,10 +12,9 @@ The console application terminates with a status code.  A non zero code indicate
 15	Cannot open input file
 16	Unit test failed
 17	Timeslot conversion overflow
-18      Hungarian failed
-19      max flow error in PathFinder library
 20      Cannot parse timeslot timestamp
 21      Cannot open log file
+25      Unspecified group member
 ```
 
 
