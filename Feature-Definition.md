@@ -20,11 +20,11 @@ An agent has a specified list of tasks it can be assigned to
 
 # Group
 
-A group is specified by an input line of space delimited text beginning with 'g'
+A group is specified by an input line of space delimited text beginning with 'g'.
 
-A group has one specified group task that it can do
+A group has one specified group task that it can do.
 
-A group has a specified list of agents that are assigned together
+A group has a specified list of agents that are assigned together.  The agents specified as group members must be previously specified.
 
 
 | Field | Value | Description
