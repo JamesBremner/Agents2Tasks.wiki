@@ -24,7 +24,7 @@ A group is specified by an input line of space delimited text beginning with 'g'
 
 A group has one specified group task that it can do.
 
-A group has a specified list of agents that are assigned together.  The agents specified as group members must be previously specified.
+A group has a specified list of agents that are assigned together.  The agents specified as group members must be previously specified.  An agent can only have membership of one group.
 
 
 | Field | Value | Description
