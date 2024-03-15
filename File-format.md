@@ -14,13 +14,13 @@ The files are space delimited text files.
 
 ## Group Agent Specification
 
+
 | Field | Value | Description
 |---|---|---|
 0 | 'g' | identifies a line specifying a group
-1 | string, no spaces | group task name
-2 | space delimited list of strings | agents that belong to the group
-
-Note that the group agent name is set to the name of the lead agent with the suffix "_group"
+1 | string, no spaces | group name
+2 | string, no spaces | group task name
+3 | space delimited list of strings | agents that belong to the group
 
 ## Timeslot Specification
 
