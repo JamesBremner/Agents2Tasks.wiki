@@ -12,6 +12,7 @@ The console application terminates with a status code.  A non zero code indicate
 15	Cannot open input file
 16	Unit test failed
 17	Timeslot conversion overflow
+18      Agent badly formatted
 20      Cannot parse timeslot timestamp
 21      Cannot open log file
 22      No timeslots specified
