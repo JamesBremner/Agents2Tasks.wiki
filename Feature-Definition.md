@@ -22,6 +22,8 @@ An agent has a specified list of tasks it can be assigned to
 
 A group is specified by an input line of space delimited text beginning with 'g'.
 
+A group has a name.
+
 A group has one specified group task that it can do.
 
 A group has a specified list of agents that are assigned together.  The agents specified as group members must be previously specified.  
@@ -29,8 +31,9 @@ A group has a specified list of agents that are assigned together.  The agents s
 | Field | Value | Description
 |---|---|---|
 0 | 'g' | identifies a line specifying a group
-1 | string, no spaces | group task name
-2 | space delimited list of strings | agents that belong to the group
+1 | string, no spaces | group name
+2 | string, no spaces | task name
+3 | space delimited list of strings | agents that belong to the group
 
 # TimeSlots
 
