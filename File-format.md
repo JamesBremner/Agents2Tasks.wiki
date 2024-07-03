@@ -19,7 +19,7 @@ The files are space delimited text files.
 |---|---|---|
 0 | 'g' | identifies a line specifying a group
 1 | string, no spaces | group name
-2 | string, no spaces | group task name
+2 | string, no spaces | task type name
 3 | space delimited list of strings | agents that belong to the group
 
 ## Timeslot Specification
